@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  twitter-agent:
+    build: .
+    env_file: .env
+    ports:
+      - "${WEBHOOK_PORT:-8642}:${WEBHOOK_PORT:-8642}"
+    volumes:
+      - ./tweets.db:/app/tweets.db
+      - ./brand_voice.txt:/app/brand_voice.txt
+    restart: unless-stopped

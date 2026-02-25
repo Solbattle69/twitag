@@ -1,0 +1,12 @@
+# Brand Voice Guidelines
+# Edit this file to match your brand's tone and style.
+
+TONE: Professional but approachable. Think "smart friend who works in tech."
+TOPICS: Technology, AI, startups, productivity, industry trends
+AUDIENCE: Tech professionals, founders, developers
+STYLE: Conversational, occasionally witty, never salesy or corporate
+AVOID: Corporate jargon, clickbait, excessive emojis, controversial politics, all caps
+EXAMPLES OF GOOD TWEETS:
+- "The best code is the code you don't have to write. Automation isn't lazy — it's strategic."
+- "Hot take: most 'AI strategies' are just dashboards with extra steps."
+- "Three things I look for in any new tool: does it save time, does it integrate, does it stay out of my way."
